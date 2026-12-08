@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "causalvit",
+    "arxiv": "2612.11463",
+    "page": "https://arxiv.org/html/2612.11463",
+    "image": "https://arxiv.org/html/2612.11463v1/fig1_overview.png",
+    "file": "./assets/papers/causalvit.webp",
+    "caption": "Figure 2: Two-stage pretraining and downstream adaptation of CausalViT. Stage 1 learns image–text semantics on 20B pairs with joint SigLIP and SuperClass supervision; Stage 2 extends the Stage 1 encoder to causal temporal modeling (KDA + MoTA) on 5B image–text and 1M-hour video–text data (captions and QA) with a large-scale LLM; Downstream Adaptation freezes CausalViT and adapts a downstream LM through a projector, with an optional PatchSelector (or direct bypass) for visual token compression.",
+    "width": 1010,
+    "height": 588,
+    "bytes": 45386
+  },
+  {
+    "slug": "loom",
+    "arxiv": "2611.06835",
+    "page": "https://arxiv.org/html/2611.06835",
+    "image": "https://arxiv.org/html/2611.06835v1/teaser.svg",
+    "file": "./assets/papers/loom.svg",
+    "caption": "Figure 1: Loop-invariant memory in LooM. (a) Decoder layer 1 (D1) writes global memory once per token, before any\nrepetition; each of D2–D6 then runs d ℓ ∈ { 0 , … , 4 } d_{\\ell}\\in\\{0,\\ldots,4\\} times (D3 and D5 at least once). Squares are\ndecoder calls on Random-Depth’s locked paths at three budgets. Every visit re-reads global memory (left), but\nonly a layer’s first visit publishes the token’s local KV entry (right); publishing arrows are drawn for\nthe 21-call path only. (b) D2, standing for ",
+    "bytes": 265318
+  },
+  {
+    "slug": "eaft",
+    "arxiv": "2601.02151",
+    "page": "https://arxiv.org/html/2601.02151",
+    "image": "https://arxiv.org/html/2601.02151v1/figs/intro1-4.png",
+    "file": "./assets/papers/eaft.webp",
+    "caption": "Figure 1: (a) Conceptual illustration. When SFT forces the model to override its strong priors (e.g., labeling a “ball” as a “truncated icosahedron”), it creates a Confident Conflict .\nFitting these conflicts distorts the model’s existing representations, leading to catastrophic forgetting. (b) Token-level entropy–probability landscape. Compared to on-policy rollouts (right), the SFT data (left) exhibits a prominent cluster of Low Entropy, Low Probability tokens.",
+    "width": 1200,
+    "height": 352,
+    "bytes": 89644
+  },
+  {
+    "slug": "medreasoner",
+    "arxiv": "2508.08177",
+    "page": "https://arxiv.org/html/2508.08177",
+    "image": "https://arxiv.org/html/2508.08177v3/teaser.png",
+    "file": "./assets/papers/medreasoner.webp",
+    "caption": "Figure 1: Comparison of annotated question and implicit clinical question. The ground-truth bounding box is green, and models’ predicted box is red. MedReasoner precisely identifies the target with the reasoning trace and achieves accurate grounding.",
+    "width": 1200,
+    "height": 361,
+    "bytes": 80824
+  },
+  {
+    "slug": "keye-vl-2",
+    "arxiv": "2606.10651",
+    "page": "https://arxiv.org/html/2606.10651",
+    "image": "https://arxiv.org/html/2606.10651v1/keye_pretrain_ppl.png",
+    "file": "./assets/papers/keye-vl-2.webp",
+    "caption": "Figure 2: The Keye-VL-2.0-30B-A3B pre-training pipeline, following a four-stage curriculum from projector initialization to 256K long-context multimodal training.",
+    "width": 1200,
+    "height": 532,
+    "bytes": 50544
+  },
+  {
+    "slug": "vibe-video-bench",
+    "arxiv": "2610.35864",
+    "page": "https://arxiv.org/html/2610.35864",
+    "image": "https://arxiv.org/html/2610.35864v3/overview_art.png",
+    "file": "./assets/papers/vibe-video-bench.webp",
+    "caption": "Figure 2 : Overview of VibeVideoBench. (a) Task construction. LLM drafting, asset collection, and human curation turn four types of real-world sources into 239 self-contained tasks. (b) Rubric construction. Three-level rubrics are grounded in task specifications and input assets and refined through model and human review. (c) Rollout and evaluation. Agents operate in native harnesses within standardized sandboxes under a one-hour budget. Programmatic checks verify delivery requirements (L1), whi",
+    "width": 830,
+    "height": 493,
+    "bytes": 74884
+  },
+  {
+    "slug": "reconstruct-to-retain",
+    "arxiv": "2612.03818",
+    "page": "https://arxiv.org/html/2612.03818",
+    "image": "https://arxiv.org/html/2612.03818v1/figure202.png",
+    "file": "./assets/papers/reconstruct-to-retain.webp",
+    "caption": "Figure 2 : Overview of Re2Re . (a) We pretrain a visual reconstruction model to predict masked visual features. (b) We train the selector through RL using semantics-preserving rewards from the frozen reconstruction model. (c) At inference, the selector scores visual tokens in one forward pass and feeds the selected features directly to the LLM.",
+    "width": 1200,
+    "height": 639,
+    "bytes": 99624
+  },
+  {
+    "slug": "vibe-previs-bench",
+    "arxiv": "2611.15789",
+    "page": "https://arxiv.org/html/2611.15789",
+    "image": "https://arxiv.org/html/2611.15789v2/fig_teaser.png",
+    "file": "./assets/papers/vibe-previs-bench.webp",
+    "caption": "Figure 1 : Proxy-conditioned real-world video generation and what VibePrevisBench evaluates. (a) From a continuation brief (first frame), a coding agent generates a 4D scene and renders its graybox proxy video on which a controllable real-world video generation model paints appearance [ 31 , 3 ] . (b) VibePrevisBench scores Rule-based Scene Check of 4D scene and VLM-based Screen Check of its proxy video against hidden ground truth facts.",
+    "width": 830,
+    "height": 343,
+    "bytes": 44144
+  },
+  {
+    "slug": "driverx",
+    "arxiv": "2505.20665",
+    "page": "https://arxiv.org/html/2505.20665",
+    "image": "https://arxiv.org/html/2505.20665v2/main.png",
+    "file": "./assets/papers/driverx.webp",
+    "caption": "Figure 1: Overview of the AutoDriveRL framework. To tackle the challenge of cross-task reasoning in autonomous driving, AutoDriveRL decomposes complex scenarios into four core tasks— Perception , Prediction , Planning and Behavior —each formulated in a VQA style. These tasks form a structured reasoning chain and are jointly optimized via RL. During training, we design task-specific reward models for each task to provide fine-grained feedback. The resulting model, DriveRX , demonstrates strong ge",
+    "width": 1200,
+    "height": 614,
+    "bytes": 84212
+  }
+]
