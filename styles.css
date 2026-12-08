@@ -91,7 +91,11 @@ h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
 h1 { font-family: var(--font-serif); font-size: clamp(42px, 6vw, 58px); font-weight: 500; letter-spacing: -0.04em; }
 .chinese-name { margin-left: 8px; font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 0.44em; font-weight: 400; letter-spacing: 0; white-space: nowrap; }
 .hero-intro { max-width: 680px; margin-top: 24px; color: var(--muted); font-size: 21px; line-height: 1.65; }
- 
+.hero-intro a { color: oklch(0.52 0.16 255); }
+.hero-intro a:hover { color: oklch(0.45 0.17 255); text-decoration: underline; text-underline-offset: 3px; }
+[data-theme="dark"] .hero-intro a { color: oklch(0.78 0.12 255); }
+[data-theme="dark"] .hero-intro a:hover { color: oklch(0.84 0.1 255); }
+
 .publications { padding-block: 64px 88px; border-top: 1px solid var(--line); }
 h2 { margin-bottom: 32px; font-family: var(--font-sans); font-size: 32px; font-weight: 400; letter-spacing: -0.025em; }
 .publication-list { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--line); }
