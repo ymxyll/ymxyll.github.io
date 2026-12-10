@@ -50,3 +50,48 @@ if (!reduceMotion.matches && 'IntersectionObserver' in window) {
 
   document.documentElement.classList.add('reveal-enabled');
 }
+
+const cvMenu = document.querySelector('#cv-menu');
+const cvToggle = document.querySelector('#cv-toggle');
+const cvDropdown = document.querySelector('#cv-dropdown');
+
+if (cvMenu && cvToggle && cvDropdown) {
+  let cvOpen = false;
+  const cvLinks = [...cvDropdown.querySelectorAll('a')];
+  const setCvOpen = (open) => {
+    cvOpen = open;
+    cvMenu.classList.toggle('is-open', open);
+    cvToggle.setAttribute('aria-expanded', String(open));
+  };
+
+  cvMenu.addEventListener('mouseenter', () => {
+    if (window.matchMedia('(hover: hover)').matches) setCvOpen(true);
+  });
+  cvMenu.addEventListener('mouseleave', () => setCvOpen(false));
+  cvMenu.addEventListener('focusout', () => {
+    setTimeout(() => {
+      if (!cvMenu.contains(document.activeElement)) setCvOpen(false);
+    }, 0);
+  });
+  cvToggle.addEventListener('click', (event) => {
+    const isKeyboard = event.detail === 0;
+    const isTouch = window.matchMedia('(hover: none)').matches;
+    setCvOpen(isKeyboard || isTouch ? !cvOpen : true);
+  });
+  cvToggle.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowDown') return;
+    event.preventDefault();
+    setCvOpen(true);
+    requestAnimationFrame(() => cvLinks[0]?.focus());
+  });
+  cvMenu.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    setCvOpen(false);
+    cvToggle.focus();
+  });
+  cvLinks.forEach((link) => link.addEventListener('click', () => setCvOpen(false)));
+  document.addEventListener('click', (event) => {
+    if (!cvMenu.contains(event.target)) setCvOpen(false);
+  });
+}
